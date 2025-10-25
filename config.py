@@ -14,7 +14,7 @@ class Config:
     SERPAPI_KEY = config('SERPAPI_KEY', default='')
     
     # Flask Configuration
-    HOST = config('FLASK_HOST', default='127.0.0.1')
+    HOST = config('FLASK_HOST', default='0.0.0.0')
     PORT = config('FLASK_PORT', default=5000, cast=int)
     DEBUG = config('FLASK_DEBUG', default=True, cast=bool)
     
